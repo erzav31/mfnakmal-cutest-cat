@@ -29,6 +29,9 @@ def main() -> int:
     if len(data) < 2 or data[:2] != b"\xff\xd8":
         print("asset is not a JPEG", file=sys.stderr)
         return 1
+    if len(data) > 1_048_576:
+        print(f"asset over the 1 MiB gate: {len(data)} bytes", file=sys.stderr)
+        return 1
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(SOURCE, OUTPUT)
     written = OUTPUT.stat().st_size

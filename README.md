@@ -1,8 +1,8 @@
 # 8-Week-Old Kitten in 1 Teacup, Caught Mid-Yawn — Cutest Cat Picture Showdown
 
-[![GitHub repo size](https://img.shields.io/github/repo-size/erzav31/mfnakmal-cutest-cat)](https://github.com/erzav31/mfnakmal-cutest-cat)
-[![GitHub last commit](https://img.shields.io/github/last-commit/erzav31/mfnakmal-cutest-cat)](https://github.com/erzav31/mfnakmal-cutest-cat)
-[![License: MIT](https://img.shields.io/github/license/erzav31/mfnakmal-cutest-cat)](https://github.com/erzav31/mfnakmal-cutest-cat/blob/main/LICENSE)
+[![make.fun · u-mfnakmal-cutest-cat-picture-showdown-f9f5e429](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
+[![rank](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/erzav31/mfnakmal-cutest-cat/rank.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
+[![reward](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/erzav31/mfnakmal-cutest-cat/reward.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
 
 Entry for [Cutest Cat Picture Showdown](https://make.fun/c/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
 (`u-mfnakmal-cutest-cat-picture-showdown-f9f5e429`) on make.fun — $2 prize, 1 paid place.
